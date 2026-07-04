@@ -1,0 +1,11 @@
+{
+  "appId": "ru.omsk.ptica",
+  "appName": "Омская птица",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#111111"
+  }
+}

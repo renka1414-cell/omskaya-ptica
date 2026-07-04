@@ -1,0 +1,16 @@
+{
+  "name": "omskaya-ptica",
+  "version": "1.0.0",
+  "description": "Омская птица — флаппи-игра про кардинала и омский бекон",
+  "private": true,
+  "scripts": {
+    "sync": "cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}
